@@ -1,0 +1,7 @@
+services:
+  tratto:
+    build: .
+    container_name: tratto
+    restart: unless-stopped
+    ports:
+      - "8080:80"
